@@ -1,0 +1,2 @@
+# Runtime dependencies for pipe_stream
+psutil>=5.9.0

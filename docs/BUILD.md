@@ -1,5 +1,30 @@
 # Build Script Usage
 
+## Dependencies
+
+### Runtime Dependencies
+
+The following Python packages are required and will be automatically installed:
+
+- **psutil** (>=5.9.0) - Process monitoring and system information
+  - Used by: `pipe_stream.monitoring` module for CPU/memory/thread/IO statistics
+
+### Install Dependencies
+
+Dependencies are automatically installed when you install the package:
+
+```bash
+pip install -e .
+```
+
+Or manually install:
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
 ## Cross-Platform Support
 
 Build scripts are available for both Windows (PowerShell) and Linux/macOS (Bash).

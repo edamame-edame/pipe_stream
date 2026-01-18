@@ -62,8 +62,8 @@ client_module = Extension(
 
 setup(
     name='pipe_stream',
-    version='0.1.0',
-    description='Pipe Stream - Python C API Stream Parser with Worker/Server/Client',
+    version='0.2.0',
+    description='Pipe Stream - Async Process Management with NDJSON, Framing, Streaming, and Monitoring',
     long_description=open('README.md', 'r', encoding='utf-8').read(),
     long_description_content_type='text/markdown',
     author='Your Name',
@@ -74,6 +74,9 @@ setup(
     package_data={
         'pipe_stream': ['*.pyi', 'py.typed'],
     },
+    install_requires=[
+        'psutil>=5.9.0',
+    ],
     python_requires='>=3.8',
     license='MIT',
     classifiers=[
